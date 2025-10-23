@@ -1,0 +1,2 @@
+# About Lahiri ISO Flasher
+Lahiri ISO Flasher is a tool initially developed by [Mastered YT Aditya](https://github.com/MYTAditya). It's a tool implemented in Python language and made in India. The UI is well done like [balenaEtcher](https://github.com/balena-io/etcher) but it contains [Rufus](https://github.com/pbatard/rufus)-like features.
