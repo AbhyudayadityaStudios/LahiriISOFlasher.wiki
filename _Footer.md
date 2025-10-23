@@ -1,0 +1,3 @@
+[![CC-BY-SA-4.0](https://camo.githubusercontent.com/6e3abac42d7e7753e21e5773e9c740a59b273e4b3989d6b49b5256605eb2d539/68747470733a2f2f6d6972726f72732e6372656174697665636f6d6d6f6e732e6f72672f70726573736b69742f627574746f6e732f38387833312f7376672f62792d73612e737667)](https://creativecommons.org/licenses/by-sa/4.0)<br>
+Copyright © 2025 **Abhyudayaditya Studios**<br>
+Copyright © 2025 **Mastered YT Aditya**
