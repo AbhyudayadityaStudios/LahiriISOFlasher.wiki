@@ -7,3 +7,6 @@ Lahiri ISO Flasher is developed in Python and the source code is useful if you o
 
 ## How the Name Made
 In "Lahiri ISO Flasher", "ISO Flasher" is the app's job and "Lahiri" is the official surname of the initial developer of the app, [Mastered YT Aditya](https://github.com/MYTAditya). That's how the name "Lahiri ISO Flasher" made.
+
+## How the Logo Made
+The official logo of Lahiri ISO Flasher contains _Pistacia vera_ symbol (in India it's known as Pista Badam). The initial developer of Lahiri ISO Flasher was eating it when he was developing the program. So before releasing it, he created a logo with Pistachio symbol. Pistachio core's color was lime which matches the theme color of [Mastered YT Aditya](https://github.com/MYTAditya) and [Abhyudayaditya Studios](https://github.com/AbhyudayadityaStudios) so it as another reason to add the Pistachio in the logo.
