@@ -1,2 +1,2 @@
-[![CC-BY-SA-4.0](https://github.com/user-attachments/assets/48e345e4-28a6-43a5-b672-950ce9c31dff)<br>
+[![CC-BY-SA-4.0](https://github.com/user-attachments/assets/48e345e4-28a6-43a5-b672-950ce9c31dff)](https://creativecommons.org/licenses/by-sa/4.0)<br>
 Copyright © 2025-Present **Abhyudayaditya Studios**
